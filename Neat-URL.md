@@ -2,14 +2,14 @@ Neat URL has some advanced options. One of those is to select your own list of r
 
 ## Request types you might want to include
 
-I have set "useful" when it's likely to contain some kind of (tracking) mess
+I have set "sometimes used for tracking." when it's likely to contain some kind of (tracking) mess
 I have set "doubtful" when I think it's not worth it
 
 To answer your question:
 
 beacon
 * Requests sent through the Beacon API.
-* Useful
+* Sometimes used for tracking.
 
 csp_report
 * Requests sent to the report-uri given in the Content-Security-Policy header, when an attempt to violate the policy is detected.
@@ -21,7 +21,7 @@ font
 
 image
 * Resources loaded to be rendered as image, except for imageset on browsers that support that type (see browser compatibility below).
-* Doubtful
+* Sometimes used for tracking.
 
 imageset
 * Images loaded by a picture element or given in an img element's srcset attribute.
@@ -29,7 +29,7 @@ imageset
 
 main_frame
  * Top-level documents loaded into a tab.
-* Useful (default)
+* Often used for tracking e-mail or promotion campaigns.
 
 media
 * Resources loaded by a  video or  audio element.
@@ -47,7 +47,7 @@ object_subrequest
 ping
 * Requests sent to the URL given in a hyperlink's ping attribute, when the hyperlink is followed.
  *Browsers that don't have a dedicated beacon type (see browser compatibility below), also label requests sent through the Beacon API as ping.
-* Useful
+* Sometimes used for tracking.
 
 script
 * Code that is loaded to be executed by a <script> element or running in a Worker.
@@ -79,7 +79,7 @@ xml_dtd
 
 xmlhttprequest
 * Requests sent by an XMLHttpRequest object or through the Fetch API.
-* Doubtful
+* Sometimes used for tracking.
 
 xslt
 * XSLT stylesheets loaded for transforming an XML document.
